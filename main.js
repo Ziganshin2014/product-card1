@@ -10,6 +10,10 @@ import { Modal } from './Modal.js';
 import { Form } from './Form.js';
 import { Drink } from './homework-13.js';
 
+const newForm = new Form('new-form');
+const newModal = new Modal('new-modal');
+const newDrink = new Drink('new-drink');
+
 
 class Phone {
   constructor(brand, model, price) {
