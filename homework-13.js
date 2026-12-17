@@ -60,7 +60,7 @@ class Cafe {
     getCafeInfo() {
         return `Cafe: ${this.name}, Location: ${this.location}`;
     }
-    OrderвDrink(drink) {
+    OrderDrink(drink) {
         return `Order: ${drink.getInfo()}`;
     }
 }
